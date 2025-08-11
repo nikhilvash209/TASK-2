@@ -1,0 +1,46 @@
+body {
+  background-color: #0fa4c18b;
+  color: #ffffff7f;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.stopwatch-container {
+  text-align: center;
+  background: #15153a;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(223, 48, 48, 0.464);
+}
+
+.time-display {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 8px;
+  background-color: #81127fc2;
+  color: white;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background-color: #893b61;
+}
+
+.laps-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+}
